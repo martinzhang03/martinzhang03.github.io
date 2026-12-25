@@ -23,10 +23,10 @@ _B.S. in Computer Science_ · Sep. 2021 – Mar. 2025
 
 ## Research Experience
 
-**BranchFlow: State Management for Interactive Video Generation**<br>
+**[Everett](https://arxiv.org/abs/2612.40198): Exact and Efficient State Restoration for Autoregressive World Models**<br>
 _UCLA & DiDi Global_ · Los Angeles, CA / Beijing, China · Jun. 2026 – Present
 
-- Led the project and proposed _BranchFlow_, a new serving abstraction for interactive video generation that enables _arbitrary-time rollback_, branching, and exact resumption without retaining the full historical KV cache.
+- Led the project and proposed _Everett_, an inference system for autoregressive world models that enables _bitwise-exact rollback_ to any historical chunk and branching from it, without retaining the full historical KV cache.
 - Showed that tracking KV at model-layer granularity bounds the cost of restoring any historical state independently of history length; built on this a hierarchical state cache with layer-wise eviction and storage policies.
 - Extended the evaluation from user-driven rollback to state-restoration scenarios, designing a workload and evaluation for each scenario.
 
